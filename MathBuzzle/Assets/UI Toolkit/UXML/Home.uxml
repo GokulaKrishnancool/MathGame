@@ -1,0 +1,116 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/USS/Home.uss?fileID=7433441132597879392&amp;guid=0cda5be92c96e414ca302d4ad23d2b81&amp;type=3#Home"/>
+    <ui:VisualElement name="Root" class="root">
+        <ui:VisualElement name="BgGradient" class="bg-gradient"/>
+        <ui:VisualElement name="BgParticles" class="bg-particles"/>
+        <ui:VisualElement name="App" class="app-container">
+            <ui:VisualElement name="Header" class="global-header">
+                <ui:VisualElement class="hdr-cell hdr-left">
+                    <ui:Label text="POINTS" class="stat-label"/>
+                    <ui:Label name="UiPoints" text="0" class="stat-val brain"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="hdr-cell hdr-mid">
+                    <ui:Button name="BtnMute" text="🔊" class="audio-toggle"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="hdr-cell hdr-right">
+                    <ui:Label text="TIME" class="stat-label align-right-text"/>
+                    <ui:VisualElement class="timer-row align-right">
+                        <ui:Label name="TimerIcon" text="⏱" class="timer-icon success"/>
+                        <ui:Label name="UiTime" text="15" class="stat-val time-val success"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="TopLevelBar" class="top-level-bar">
+                <ui:VisualElement name="UiProgress" class="ui-progress"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="HomeScreen" class="screen home-screen">
+                <ui:VisualElement class="home-hero">
+                    <ui:Label name="GameTitle" text="MATHQUE" class="title-glow autosize-title"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="home-panel" style="height: 27%;">
+                    <ui:Label text="🏆 RECORDS" class="section-label"/>
+                    <ui:VisualElement name="ScoreCard" class="pill-card glass-card">
+                        <ui:VisualElement name="HighScoreFxLayer" class="fx-layer"/>
+                        <ui:VisualElement class="pill-card-inner stats-inner">
+                            <ui:VisualElement class="record-row">
+                                <ui:Label text="💎 HIGH SCORE" class="record-title"/>
+                                <ui:Label name="LblHighScore" text="0" class="record-value gold"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="record-row">
+                                <ui:Label text="🚀 MAX LEVEL" class="record-title"/>
+                                <ui:Label name="LblHighLevel" text="1" class="record-value brain"/>
+                            </ui:VisualElement>
+                            <ui:Label name="LblNewRecord" text="NEW HIGH SCORE!" class="new-record hidden"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="home-spacer"/>
+                <ui:VisualElement class="home-cta" style="width: 100%; height: 30%;">
+                    <ui:Button name="BtnStartMission" text="START MISSION" class="btn-gradient btn-wide btn-cta"/>
+                    <ui:Label text="Tip: Fast answers build streak bonus." class="home-hint"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="GameScreen" class="screen game-screen hidden">
+                <ui:VisualElement class="game-top-row game-top-row-bg">
+                    <ui:VisualElement class="game-stat">
+                        <ui:Label text="LEVEL" class="stat-label"/>
+                        <ui:Label name="UiLevel" text="1" class="stat-val"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="game-stat align-right">
+                        <ui:Label text="BEST STREAK" class="stat-label align-right-text"/>
+                        <ui:Label name="UiBestStreak" text="0" class="stat-val gold"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="MainCard" class="q-frame card-pop">
+                    <ui:VisualElement class="q-inner">
+                        <ui:VisualElement name="TimerBar" class="timer-bar success"/>
+                        <ui:VisualElement class="q-split"/>
+                        <ui:VisualElement class="q-content">
+                            <ui:Label name="UiCategory" text="ADDITION" class="q-mode"/>
+                            <ui:Label name="UiQuestion" text="10 + 4" class="q-problem autosize-problem"/>
+                            <ui:Label name="UiInput" text="" class="ans-display autosize-answer"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="Numpad" class="pad pad-pop">
+                    <ui:Button name="B1" text="1" class="pad-btn"/>
+                    <ui:Button name="B2" text="2" class="pad-btn"/>
+                    <ui:Button name="B3" text="3" class="pad-btn"/>
+                    <ui:Button name="B4" text="4" class="pad-btn"/>
+                    <ui:Button name="B5" text="5" class="pad-btn"/>
+                    <ui:Button name="B6" text="6" class="pad-btn"/>
+                    <ui:Button name="B7" text="7" class="pad-btn"/>
+                    <ui:Button name="B8" text="8" class="pad-btn"/>
+                    <ui:Button name="B9" text="9" class="pad-btn"/>
+                    <ui:Button name="BClear" text="C" class="pad-btn pad-red"/>
+                    <ui:Button name="B0" text="0" class="pad-btn"/>
+                    <ui:Button name="BGo" text="GO" class="pad-btn pad-green"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="LevelUpModal" class="levelup hidden">
+            <ui:VisualElement class="levelup-card">
+                <ui:Label text="LEVEL UP!" class="congrats-text autosize-title"/>
+                <ui:Label name="LevelUpLine" text="CONGRATS! REACHED LEVEL 2" class="levelup-line autosize-desc"/>
+                <ui:Button name="BtnContinue" text="CONTINUE" class="btn-gradient btn-wide btn-cta"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="UiModal" class="overlay hidden">
+            <ui:VisualElement class="modal-frame modal-pop">
+                <ui:Label name="ModalTitle" text="TIME&apos;S UP!" class="modal-title"/>
+                <ui:VisualElement class="result-card glass-card">
+                    <ui:Label text="THE PROBLEM" class="result-small"/>
+                    <ui:Label name="ModalQuestion" text="10 + 4 = ?" class="result-problem"/>
+                    <ui:Label text="YOUR INPUT" class="result-small"/>
+                    <ui:Label name="ModalUserAns" text="None" class="result-wrong"/>
+                    <ui:Label text="CORRECT ANSWER" class="result-small"/>
+                    <ui:Label name="ModalCorrectAns" text="14" class="result-correct"/>
+                </ui:VisualElement>
+                <ui:Button name="RevivePointsBtn" text="🧠 USE 200 POINTS" class="btn-pill"/>
+                <ui:Button name="ReviveAdBtn" text="📺 WATCH AD (+100 PTS)" class="btn-pill"/>
+                <ui:Button name="RestartBtn" text="RESTART GAME" class="btn-pill"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label name="FloatTip" text="GREAT JOB!" class="float-tip" style="opacity: 1; width: 35%; top: 14%; background-color: rgb(250, 230, 0); border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px; text-shadow: 0 0 0 rgb(106, 155, 185); -unity-text-outline-color: rgb(89, 148, 152); color: rgb(78, 105, 130);"/>
+    </ui:VisualElement>
+</ui:UXML>
